@@ -1,0 +1,32 @@
+[project]
+name = "jevoodle-api"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.34,<1",
+    "httpx>=0.28,<1",
+    "pillow>=11,<13",
+    "numpy>=2,<3",
+    "google-cloud-storage>=3,<4",
+    "uvloop>=0.24,<1 ; implementation_name == 'cpython' and sys_platform != 'cygwin' and sys_platform != 'win32'",
+    "httptools>=0.9,<1",
+    # HTTPcore 1.0.9 otherwise retries a failed import on its hot path.
+    "sniffio>=1.3,<2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "pytest-asyncio>=0.25,<2", "ruff>=0.11,<1"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-m 'not live'"
+markers = ["live: paid TypeSafe smoke checks, explicitly selected only"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

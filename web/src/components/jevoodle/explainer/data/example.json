@@ -1,0 +1,88 @@
+{
+  "question": "Which of these things is the hand-drawn sketch in `drawing` most likely meant to be? The sketch may be unfinished.",
+  "request": {
+    "model": "jev-1.14.0",
+    "state": {
+      "drawing": "drawing-image"
+    },
+    "questions": {
+      "what": {
+        "type": "choice",
+        "instructions": "Which of these things is the hand-drawn sketch in `drawing` most likely meant to be? The sketch may be unfinished.",
+        "criteria": {
+          "bicycle": null,
+          "see saw": null,
+          "dumbbell": null
+        }
+      }
+    }
+  },
+  "response": {
+    "answers": {
+      "what": {
+        "type": "choice",
+        "choice": "bicycle",
+        "confidence": 0.58,
+        "probabilities": {
+          "bicycle": 0.59,
+          "see saw": 0.19,
+          "dumbbell": 0.06
+        }
+      }
+    }
+  },
+  "probabilities": {
+    "snail": 0.0,
+    "spider": 0.0,
+    "bee": 0.0,
+    "rabbit": 0.0,
+    "squirrel": 0.0,
+    "cat": 0.0,
+    "crab": 0.0,
+    "fish": 0.0,
+    "horse": 0.0,
+    "bird": 0.0,
+    "pig": 0.0,
+    "snake": 0.0,
+    "banana": 0.01,
+    "apple": 0.0,
+    "mushroom": 0.01,
+    "donut": 0.0,
+    "lollipop": 0.05,
+    "sandwich": 0.0,
+    "pineapple": 0.0,
+    "popsicle": 0.0,
+    "leaf": 0.0,
+    "flower": 0.0,
+    "star": 0.0,
+    "sun": 0.0,
+    "snowman": 0.0,
+    "mountain": 0.0,
+    "cloud": 0.0,
+    "rainbow": 0.0,
+    "sailboat": 0.01,
+    "helicopter": 0.02,
+    "airplane": 0.01,
+    "car": 0.0,
+    "tractor": 0.0,
+    "bicycle": 0.59,
+    "rollerskates": 0.04,
+    "dumbbell": 0.06,
+    "see saw": 0.19,
+    "skateboard": 0.01,
+    "guitar": 0.0,
+    "stairs": 0.0,
+    "door": 0.0,
+    "tent": 0.0,
+    "envelope": 0.0,
+    "angel": 0.0,
+    "circle": 0.0,
+    "chair": 0.0,
+    "hammer": 0.0,
+    "hand": 0.0,
+    "ladder": 0.0,
+    "mermaid": 0.0
+  },
+  "timeMs": 7750,
+  "id": "qd-4624139417550848"
+}

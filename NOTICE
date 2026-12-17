@@ -1,0 +1,13 @@
+Jevoodle game code: Copyright (c) 2026 Eventum, MIT License.
+
+Sketches: Google's Quick, Draw! dataset, CC BY 4.0.
+Source: https://github.com/googlecreativelab/quickdraw-dataset
+License: https://creativecommons.org/licenses/by/4.0/
+The included sketches are rendered, normalized and replayed by this game.
+Recorded model answers and fingerprints accompany some sketches.
+
+MP4 muxer: Copyright (c) 2023 Vanilagy, MIT License.
+See web/src/components/jevoodle/vendor/mp4-muxer/LICENSE.
+
+Geist and JetBrains Mono fonts: SIL Open Font License 1.1.
+Their license texts are beside the fonts in the share-preview route.

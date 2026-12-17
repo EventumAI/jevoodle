@@ -1,0 +1,505 @@
+{
+  "source": "server/data/decks.json, checked December 11, 2026",
+  "labels": [
+    {
+      "label": "snail",
+      "phrase": "a snail",
+      "plural": false
+    },
+    {
+      "label": "spider",
+      "phrase": "a spider",
+      "plural": false
+    },
+    {
+      "label": "bee",
+      "phrase": "a bee",
+      "plural": false
+    },
+    {
+      "label": "rabbit",
+      "phrase": "a rabbit",
+      "plural": false
+    },
+    {
+      "label": "squirrel",
+      "phrase": "a squirrel",
+      "plural": false
+    },
+    {
+      "label": "cat",
+      "phrase": "a cat",
+      "plural": false
+    },
+    {
+      "label": "crab",
+      "phrase": "a crab",
+      "plural": false
+    },
+    {
+      "label": "fish",
+      "phrase": "a fish",
+      "plural": false
+    },
+    {
+      "label": "horse",
+      "phrase": "a horse",
+      "plural": false
+    },
+    {
+      "label": "bird",
+      "phrase": "a bird",
+      "plural": false
+    },
+    {
+      "label": "pig",
+      "phrase": "a pig",
+      "plural": false
+    },
+    {
+      "label": "snake",
+      "phrase": "a snake",
+      "plural": false
+    },
+    {
+      "label": "banana",
+      "phrase": "a banana",
+      "plural": false
+    },
+    {
+      "label": "apple",
+      "phrase": "an apple",
+      "plural": false
+    },
+    {
+      "label": "mushroom",
+      "phrase": "a mushroom",
+      "plural": false
+    },
+    {
+      "label": "donut",
+      "phrase": "a donut",
+      "plural": false
+    },
+    {
+      "label": "lollipop",
+      "phrase": "a lollipop",
+      "plural": false
+    },
+    {
+      "label": "sandwich",
+      "phrase": "a sandwich",
+      "plural": false
+    },
+    {
+      "label": "pineapple",
+      "phrase": "a pineapple",
+      "plural": false
+    },
+    {
+      "label": "popsicle",
+      "phrase": "a popsicle",
+      "plural": false
+    },
+    {
+      "label": "leaf",
+      "phrase": "a leaf",
+      "plural": false
+    },
+    {
+      "label": "flower",
+      "phrase": "a flower",
+      "plural": false
+    },
+    {
+      "label": "star",
+      "phrase": "a star",
+      "plural": false
+    },
+    {
+      "label": "sun",
+      "phrase": "a sun",
+      "plural": false
+    },
+    {
+      "label": "snowman",
+      "phrase": "a snowman",
+      "plural": false
+    },
+    {
+      "label": "mountain",
+      "phrase": "a mountain",
+      "plural": false
+    },
+    {
+      "label": "cloud",
+      "phrase": "a cloud",
+      "plural": false
+    },
+    {
+      "label": "rainbow",
+      "phrase": "a rainbow",
+      "plural": false
+    },
+    {
+      "label": "sailboat",
+      "phrase": "a sailboat",
+      "plural": false
+    },
+    {
+      "label": "helicopter",
+      "phrase": "a helicopter",
+      "plural": false
+    },
+    {
+      "label": "airplane",
+      "phrase": "an airplane",
+      "plural": false
+    },
+    {
+      "label": "car",
+      "phrase": "a car",
+      "plural": false
+    },
+    {
+      "label": "tractor",
+      "phrase": "a tractor",
+      "plural": false
+    },
+    {
+      "label": "bicycle",
+      "phrase": "a bicycle",
+      "plural": false
+    },
+    {
+      "label": "rollerskates",
+      "phrase": "rollerskates",
+      "plural": true
+    },
+    {
+      "label": "dumbbell",
+      "phrase": "a dumbbell",
+      "plural": false
+    },
+    {
+      "label": "see saw",
+      "phrase": "a see saw",
+      "plural": false
+    },
+    {
+      "label": "skateboard",
+      "phrase": "a skateboard",
+      "plural": false
+    },
+    {
+      "label": "guitar",
+      "phrase": "a guitar",
+      "plural": false
+    },
+    {
+      "label": "stairs",
+      "phrase": "stairs",
+      "plural": true
+    },
+    {
+      "label": "door",
+      "phrase": "a door",
+      "plural": false
+    },
+    {
+      "label": "tent",
+      "phrase": "a tent",
+      "plural": false
+    },
+    {
+      "label": "envelope",
+      "phrase": "an envelope",
+      "plural": false
+    },
+    {
+      "label": "angel",
+      "phrase": "an angel",
+      "plural": false
+    },
+    {
+      "label": "circle",
+      "phrase": "a circle",
+      "plural": false
+    },
+    {
+      "label": "chair",
+      "phrase": "a chair",
+      "plural": false
+    },
+    {
+      "label": "hammer",
+      "phrase": "a hammer",
+      "plural": false
+    },
+    {
+      "label": "hand",
+      "phrase": "a hand",
+      "plural": false
+    },
+    {
+      "label": "ladder",
+      "phrase": "a ladder",
+      "plural": false
+    },
+    {
+      "label": "mermaid",
+      "phrase": "a mermaid",
+      "plural": false
+    },
+    {
+      "label": "wheel",
+      "phrase": "a wheel",
+      "plural": false
+    },
+    {
+      "label": "church",
+      "phrase": "a church",
+      "plural": false
+    },
+    {
+      "label": "harp",
+      "phrase": "a harp",
+      "plural": false
+    },
+    {
+      "label": "sock",
+      "phrase": "a sock",
+      "plural": false
+    },
+    {
+      "label": "hot air balloon",
+      "phrase": "a hot air balloon",
+      "plural": false
+    },
+    {
+      "label": "house",
+      "phrase": "a house",
+      "plural": false
+    },
+    {
+      "label": "ice cream",
+      "phrase": "an ice cream",
+      "plural": false
+    },
+    {
+      "label": "hedgehog",
+      "phrase": "a hedgehog",
+      "plural": false
+    },
+    {
+      "label": "swing set",
+      "phrase": "a swing set",
+      "plural": false
+    },
+    {
+      "label": "compass",
+      "phrase": "a compass",
+      "plural": false
+    },
+    {
+      "label": "scissors",
+      "phrase": "scissors",
+      "plural": true
+    },
+    {
+      "label": "onion",
+      "phrase": "an onion",
+      "plural": false
+    },
+    {
+      "label": "pants",
+      "phrase": "pants",
+      "plural": true
+    },
+    {
+      "label": "paper clip",
+      "phrase": "a paper clip",
+      "plural": false
+    },
+    {
+      "label": "camera",
+      "phrase": "a camera",
+      "plural": false
+    },
+    {
+      "label": "carrot",
+      "phrase": "a carrot",
+      "plural": false
+    },
+    {
+      "label": "flashlight",
+      "phrase": "a flashlight",
+      "plural": false
+    },
+    {
+      "label": "sheep",
+      "phrase": "a sheep",
+      "plural": false
+    },
+    {
+      "label": "tornado",
+      "phrase": "a tornado",
+      "plural": false
+    },
+    {
+      "label": "bat",
+      "phrase": "a bat",
+      "plural": false
+    },
+    {
+      "label": "diamond",
+      "phrase": "a diamond",
+      "plural": false
+    },
+    {
+      "label": "umbrella",
+      "phrase": "an umbrella",
+      "plural": false
+    },
+    {
+      "label": "fork",
+      "phrase": "a fork",
+      "plural": false
+    },
+    {
+      "label": "vase",
+      "phrase": "a vase",
+      "plural": false
+    },
+    {
+      "label": "broom",
+      "phrase": "a broom",
+      "plural": false
+    },
+    {
+      "label": "grapes",
+      "phrase": "grapes",
+      "plural": true
+    },
+    {
+      "label": "square",
+      "phrase": "a square",
+      "plural": false
+    },
+    {
+      "label": "tennis racquet",
+      "phrase": "a tennis racquet",
+      "plural": false
+    },
+    {
+      "label": "toaster",
+      "phrase": "a toaster",
+      "plural": false
+    },
+    {
+      "label": "tooth",
+      "phrase": "a tooth",
+      "plural": false
+    },
+    {
+      "label": "whale",
+      "phrase": "a whale",
+      "plural": false
+    },
+    {
+      "label": "cake",
+      "phrase": "a cake",
+      "plural": false
+    },
+    {
+      "label": "fan",
+      "phrase": "a fan",
+      "plural": false
+    },
+    {
+      "label": "light bulb",
+      "phrase": "a light bulb",
+      "plural": false
+    },
+    {
+      "label": "spoon",
+      "phrase": "a spoon",
+      "plural": false
+    },
+    {
+      "label": "submarine",
+      "phrase": "a submarine",
+      "plural": false
+    },
+    {
+      "label": "toothbrush",
+      "phrase": "a toothbrush",
+      "plural": false
+    },
+    {
+      "label": "train",
+      "phrase": "a train",
+      "plural": false
+    },
+    {
+      "label": "windmill",
+      "phrase": "a windmill",
+      "plural": false
+    },
+    {
+      "label": "bed",
+      "phrase": "a bed",
+      "plural": false
+    },
+    {
+      "label": "peanut",
+      "phrase": "a peanut",
+      "plural": false
+    },
+    {
+      "label": "cactus",
+      "phrase": "a cactus",
+      "plural": false
+    },
+    {
+      "label": "dolphin",
+      "phrase": "a dolphin",
+      "plural": false
+    },
+    {
+      "label": "frying pan",
+      "phrase": "a frying pan",
+      "plural": false
+    },
+    {
+      "label": "cup",
+      "phrase": "a cup",
+      "plural": false
+    },
+    {
+      "label": "bulldozer",
+      "phrase": "a bulldozer",
+      "plural": false
+    },
+    {
+      "label": "butterfly",
+      "phrase": "a butterfly",
+      "plural": false
+    },
+    {
+      "label": "eye",
+      "phrase": "an eye",
+      "plural": false
+    },
+    {
+      "label": "hat",
+      "phrase": "a hat",
+      "plural": false
+    },
+    {
+      "label": "key",
+      "phrase": "a key",
+      "plural": false
+    }
+  ]
+}

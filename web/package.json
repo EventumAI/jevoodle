@@ -1,0 +1,38 @@
+{
+  "name": "jevoodle-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/run.mjs dev",
+    "build": "next build",
+    "start": "node scripts/run.mjs start",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "next": "15.5.19",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
+    "motion": "12.38.0",
+    "sharp": "0.33.5",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@playwright/test": "1.59.1",
+    "tailwindcss": "4.2.4",
+    "@tailwindcss/postcss": "4.2.4"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "sharp"
+    ]
+  }
+}

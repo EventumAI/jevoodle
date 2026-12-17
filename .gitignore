@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+.next/
+.data/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.tsbuildinfo
+.env*
+playwright-report/
+test-results/

@@ -1,0 +1,560 @@
+@import 'tailwindcss';
+@custom-variant dark (&:is(.dark *));
+
+
+
+:root {
+  
+  font-size: clamp(0.875rem, 0.833rem + 0.185vw, 1.125rem);
+
+  
+  --grey-50: #f0f3f7;
+  --grey-100: #e4e7ec;
+  --grey-300: #cfd0d8;
+  --grey-400: #9791a7;
+  --grey-500: #696475;
+  --black-800: #28203d;
+  --black-900: #110828;
+  --brand-primary: #f35e5c;
+  --brand-primary-deep: #dc4441; 
+  --neutral-850: #262626; 
+  --system-success: #22a06b;
+  --system-error: #ea512e;
+  
+  --system-error-strong: #c53a1e;
+
+  
+  --bg-white: var(--grey-50);
+  --bg-grey: var(--grey-100);
+  --bg-silver: var(--grey-300);
+  --bg-black: var(--black-900);
+  --bg-dark: var(--black-800);
+  --bg-coral: var(--brand-primary);
+  --bg-coral-deep: var(--brand-primary-deep);
+
+  --border-grey: var(--grey-100);
+  
+  --border-strong: var(--grey-500);
+  --border-black: var(--black-900);
+  --border-dark: var(--black-800);
+  --border-coral: var(--brand-primary);
+  --border-coral-deep: var(--brand-primary-deep);
+  --border-white: var(--grey-50);
+  --border-silver: var(--grey-300);
+
+  --text-black: var(--black-900);
+  --text-grey: var(--grey-500);
+  --text-silver: var(--grey-400);
+  --text-white: var(--grey-50);
+  --text-coral: var(--brand-primary);
+  --text-coral-deep: var(--brand-primary-deep);
+
+  
+  --space-0: 0;
+  --space-0_5: 0.125rem;   
+  --space-1: 0.25rem;      
+  --space-1_5: 0.375rem;   
+  --space-2: 0.5rem;       
+  --space-3: 0.75rem;      
+  --space-4: 1rem;         
+  --space-5: 1.25rem;      
+  --space-6: 1.5rem;       
+  --space-7: 1.75rem;      
+  --space-8: 2rem;         
+  --space-9: 2.25rem;      
+  --space-10: 2.5rem;      
+  --space-12: 3rem;        
+  --space-14: 3.5rem;      
+  --space-16: 4rem;        
+  --space-18: 4.5rem;      
+  --space-20: 5rem;        
+  --space-22: 5.5rem;      
+  --space-24: 6rem;        
+  --space-26: 6.5rem;      
+  --space-28: 7rem;        
+  --space-30: 7.5rem;      
+  --space-32: 8rem;        
+
+  
+  --border-0: 0px;
+  --border-tiny: 1px;
+  --border-small: 1.25px;
+  --border-medium: 1.5px;
+  --border-big: 2px;
+
+  
+  
+  --section-small:  3.75rem;  
+  --section-medium: 5rem;     
+  --section-large:  5.5rem;   
+
+  
+  --section-block-top:    3rem;    
+  --section-block-bottom: 3.75rem; 
+
+  
+  --site-width: 100rem;               
+  --line-bleed: 0.5rem;               
+  --site-margin: 3rem;                
+  --site-gutter: 0.5rem;              
+  --site-column-count: 12;
+
+  --site-max-width: min(var(--site-width), 100vw);
+  --container-main: var(--site-max-width);                                              
+  --container-content: calc(var(--site-max-width) - var(--site-margin) * 2);            
+
+  --site-gutter-total: calc(var(--site-gutter) * (var(--site-column-count) - 1));
+  --column-width-1: calc((var(--container-content) - var(--site-gutter-total)) / var(--site-column-count));
+  --column-width-plus-gutter: calc(var(--column-width-1) + var(--site-gutter));
+
+  
+  --strip-w-bled: calc((100% - 2 * var(--line-bleed) + var(--site-gutter)) / 12);
+  --strip-w-flat: calc((100% - 11 * var(--site-gutter)) / 12);
+
+  --column-width-2: calc(var(--column-width-plus-gutter) * 2 - var(--site-gutter));
+  --column-width-3: calc(var(--column-width-plus-gutter) * 3 - var(--site-gutter));
+  --column-width-4: calc(var(--column-width-plus-gutter) * 4 - var(--site-gutter));
+  --column-width-5: calc(var(--column-width-plus-gutter) * 5 - var(--site-gutter));
+  --column-width-6: calc(var(--column-width-plus-gutter) * 6 - var(--site-gutter));
+  --column-width-7: calc(var(--column-width-plus-gutter) * 7 - var(--site-gutter));
+  --column-width-8: calc(var(--column-width-plus-gutter) * 8 - var(--site-gutter));
+  --column-width-9: calc(var(--column-width-plus-gutter) * 9 - var(--site-gutter));
+  --column-width-10: calc(var(--column-width-plus-gutter) * 10 - var(--site-gutter));
+  --column-width-11: calc(var(--column-width-plus-gutter) * 11 - var(--site-gutter));
+  --column-width-12: calc(var(--column-width-plus-gutter) * 12 - var(--site-gutter));
+
+  --max-width-xhuge: calc(var(--column-width-plus-gutter) * (var(--site-column-count) - 1) - var(--site-gutter));
+  --max-width-huge: calc(var(--column-width-plus-gutter) * (var(--site-column-count) - 2) - var(--site-gutter));
+  --max-width-xxlarge: calc(var(--column-width-plus-gutter) * (var(--site-column-count) - 3) - var(--site-gutter));
+  --max-width-xlarge: calc(var(--column-width-plus-gutter) * (var(--site-column-count) - 4) - var(--site-gutter));
+  --max-width-large: calc(var(--column-width-plus-gutter) * (var(--site-column-count) - 5) - var(--site-gutter));
+  --max-width-medium: calc(var(--column-width-plus-gutter) * (var(--site-column-count) - 6) - var(--site-gutter));
+  --max-width-xmedium: calc(var(--column-width-plus-gutter) * (var(--site-column-count) - 7) - var(--site-gutter));
+  --max-width-small: calc(var(--column-width-plus-gutter) * (var(--site-column-count) - 8) - var(--site-gutter));
+  --max-width-xsmall: calc(var(--column-width-plus-gutter) * (var(--site-column-count) - 9) - var(--site-gutter));
+  --max-width-xxsmall: calc(var(--column-width-plus-gutter) * (var(--site-column-count) - 10) - var(--site-gutter));
+  --max-width-tiny: calc(var(--column-width-plus-gutter) * (var(--site-column-count) - 11) - var(--site-gutter));
+
+  
+  --container-tiny: var(--max-width-tiny);
+  --container-xxsmall: var(--max-width-xxsmall);
+  --container-xsmall: var(--max-width-xsmall);
+  --container-small: var(--max-width-small);
+  --container-xmedium: var(--max-width-xmedium);
+  --container-medium: var(--max-width-medium);
+  --container-large: var(--max-width-large);
+  --container-xlarge: var(--max-width-xlarge);
+  --container-xxlarge: var(--max-width-xxlarge);
+  --container-huge: var(--max-width-huge);
+  --container-xhuge: var(--max-width-xhuge);
+
+  --grid-main: repeat(var(--site-column-count), minmax(0, 1fr));
+
+  
+  --font-primary: var(--font-primary-family), system-ui, sans-serif;
+  --font-secondary: var(--font-secondary-family), ui-monospace, monospace;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  
+  --text-super:   3.5rem;   
+  --text-h1:      3.25rem;  
+  --text-h2:      3rem;     
+  --text-h3:      2.5rem;   
+  --text-h4:      2rem;     
+  --text-h5:      1.5rem;   
+  --text-h6:      1.25rem;  
+  --text-large:   1.25rem;  
+  --text-medium:  1.125rem; 
+  --text-regular: 1rem;     
+  
+  --text-small:   0.9375rem; 
+  --text-tiny:    0.8125rem; 
+  --text-caption: 0.6875rem; 
+  
+  --text-label:   0.625rem;  
+  
+  --text-nav:     0.875rem;  
+}
+
+
+
+@media (max-width: 64rem) {
+  :root {
+    --site-margin: 1rem;       
+    --site-gutter: 0.5rem;     
+    
+    
+
+    
+    --text-super: 2.5rem;   
+    --text-h1:    2.5rem;   
+    --text-h2:    2.25rem;  
+    --text-h3:    2rem;     
+    --text-h4:    1.75rem;  
+  }
+}
+
+
+@media (max-width: 30rem) {
+  :root {
+    --section-block-top: 3.45rem; 
+  }
+}
+
+
+.dark {
+  --bg-white: var(--black-900);
+  --bg-grey: var(--black-900);
+  --bg-silver: var(--black-900);
+  --bg-black: var(--grey-50);
+  --bg-dark: var(--grey-50);
+  --bg-coral: var(--brand-primary);
+
+  --border-grey: #28213e;
+  --border-strong: var(--grey-400);
+  --border-black: var(--grey-50);
+  --border-dark: var(--grey-50);
+  --border-coral: var(--brand-primary);
+  --border-white: var(--black-900);
+  --border-silver: var(--black-900);
+
+  --text-black: var(--grey-50);
+  --text-grey: var(--grey-400);
+  --text-silver: var(--grey-400);
+  --text-white: var(--black-900);
+  --text-coral: var(--black-900);
+  --system-error-strong: var(--system-error); 
+}
+
+
+@theme inline {
+  
+  --breakpoint-sm: initial;        
+  --breakpoint-md: 30rem;          
+  --breakpoint-lg: 48rem;          
+  --breakpoint-xl: 64.0625rem;     
+  --breakpoint-2xl: initial;       
+
+  
+  --color-bg-white: var(--bg-white);
+  --color-bg-grey: var(--bg-grey);
+  --color-bg-silver: var(--bg-silver);
+  --color-bg-black: var(--bg-black);
+  --color-bg-dark: var(--bg-dark);
+  --color-bg-coral: var(--bg-coral);
+  --color-bg-coral-deep: var(--bg-coral-deep);
+
+  --color-border-grey: var(--border-grey);
+  --color-border-strong: var(--border-strong);
+  --color-border-black: var(--border-black);
+  --color-border-dark: var(--border-dark);
+  --color-border-coral: var(--border-coral);
+  --color-border-coral-deep: var(--border-coral-deep);
+  --color-border-white: var(--border-white);
+  --color-border-silver: var(--border-silver);
+
+  --color-text-black: var(--text-black);
+  --color-text-grey: var(--text-grey);
+  --color-text-silver: var(--text-silver);
+  --color-text-white: var(--text-white);
+  --color-text-coral: var(--text-coral);
+  --color-text-coral-deep: var(--text-coral-deep);
+
+  
+  --color-grey-50: var(--grey-50);
+  --color-grey-100: var(--grey-100);
+  --color-grey-300: var(--grey-300);
+  --color-grey-400: var(--grey-400);
+  --color-grey-500: var(--grey-500);
+  --color-black-800: var(--black-800);
+  --color-black-900: var(--black-900);
+  --color-neutral-850: var(--neutral-850);
+  --color-coral: var(--brand-primary);
+  --color-success: var(--system-success);
+  --color-error: var(--system-error);
+  --color-error-strong: var(--system-error-strong);
+
+  
+  --spacing-0: var(--space-0);
+  --spacing-0_5: var(--space-0_5);
+  --spacing-1: var(--space-1);
+  --spacing-1_5: var(--space-1_5);
+  --spacing-2: var(--space-2);
+  --spacing-3: var(--space-3);
+  --spacing-4: var(--space-4);
+  --spacing-5: var(--space-5);
+  --spacing-6: var(--space-6);
+  --spacing-7: var(--space-7);
+  --spacing-8: var(--space-8);
+  --spacing-9: var(--space-9);
+  --spacing-10: var(--space-10);
+  --spacing-12: var(--space-12);
+  --spacing-14: var(--space-14);
+  --spacing-16: var(--space-16);
+  --spacing-18: var(--space-18);
+  --spacing-20: var(--space-20);
+  --spacing-22: var(--space-22);
+  --spacing-24: var(--space-24);
+  --spacing-26: var(--space-26);
+  --spacing-28: var(--space-28);
+  --spacing-30: var(--space-30);
+  --spacing-32: var(--space-32);
+
+  
+  --spacing-section-small: var(--section-small);
+  --spacing-section-medium: var(--section-medium);
+  --spacing-section-large: var(--section-large);
+  --spacing-block-top: var(--section-block-top);
+  --spacing-block-bottom: var(--section-block-bottom);
+
+  
+  --spacing-col-1: var(--column-width-1);
+  --spacing-col-2: var(--column-width-2);
+  --spacing-col-3: var(--column-width-3);
+  --spacing-col-4: var(--column-width-4);
+  --spacing-col-5: var(--column-width-5);
+  --spacing-col-6: var(--column-width-6);
+  --spacing-col-7: var(--column-width-7);
+  --spacing-col-8: var(--column-width-8);
+  --spacing-col-9: var(--column-width-9);
+  --spacing-col-10: var(--column-width-10);
+  --spacing-col-11: var(--column-width-11);
+  --spacing-col-12: var(--column-width-12);
+  --spacing-gutter: var(--site-gutter);
+  --spacing-margin: var(--site-margin);
+
+  
+  --container-main: min(var(--site-width), 100vw);                                  
+  --container-content: calc(min(var(--site-width), 100vw) - var(--site-margin) * 2); 
+  --container-tiny: var(--max-width-tiny);
+  --container-xxsmall: var(--max-width-xxsmall);
+  --container-xsmall: var(--max-width-xsmall);
+  --container-small: var(--max-width-small);
+  --container-xmedium: var(--max-width-xmedium);
+  --container-medium: var(--max-width-medium);
+  --container-large: var(--max-width-large);
+  --container-xlarge: var(--max-width-xlarge);
+  --container-xxlarge: var(--max-width-xxlarge);
+  --container-huge: var(--max-width-huge);
+  --container-xhuge: var(--max-width-xhuge);
+
+  
+  --radius-small: 0.25rem;   
+  --radius-medium: 0.5rem;   
+  --radius-large: 1rem;      
+  --radius-round: 624.9375rem; 
+
+  
+  --ease-motion-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-motion-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-motion-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-slide: cubic-bezier(0.22, 0.61, 0.36, 1);
+
+  
+  --font-primary: var(--font-primary);
+  --font-secondary: var(--font-secondary);
+
+  
+  --text-super: var(--text-super);
+  --text-h1: var(--text-h1);
+  --text-h2: var(--text-h2);
+  --text-h3: var(--text-h3);
+  --text-h4: var(--text-h4);
+  --text-h5: var(--text-h5);
+  --text-h6: var(--text-h6);
+  --text-large: var(--text-large);
+  --text-medium: var(--text-medium);
+  --text-regular: var(--text-regular);
+  --text-small: var(--text-small);
+  --text-tiny: var(--text-tiny);
+  --text-caption: var(--text-caption);
+}
+
+
+
+@layer components {
+  [class*='typ-'] {
+    text-box: trim-both cap alphabetic;
+  }
+
+  
+  
+  .no-text-box-trim :is([class*='typ-'], [class*='text-box:trim-both']) {
+    --cap-ascent: 1.005; 
+    --cap-descent: 0.295; 
+    margin-top: calc(
+      -1 *
+        ((1lh - (var(--cap-ascent) + var(--cap-descent)) * 1em) / 2 +
+          var(--cap-ascent) * 1em - 1cap)
+    );
+    margin-bottom: calc(
+      -1 *
+        ((1lh - (var(--cap-ascent) + var(--cap-descent)) * 1em) / 2 +
+          var(--cap-descent) * 1em)
+    );
+  }
+  
+  .no-text-box-trim :is(.typ-caption, .typ-mono, .typ-label, [class~='font-secondary']) {
+    --cap-ascent: 1.02; 
+    --cap-descent: 0.3; 
+  }
+  
+  .no-text-box-trim
+    :is([class*='typ-'], [class*='text-box:trim-both']):is(
+      [class~='flex'],
+      [class~='inline-flex'],
+      [class~='grid'],
+      [class~='inline-grid'],
+      [class~='table'],
+      [class~='inline-table'],
+      [class~='contents']
+    ) {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .typ-super {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--text-super);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+  .typ-h1 {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--text-h1);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  .typ-h2 {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--text-h2);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+  .typ-h3 {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--text-h3);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+  .typ-h4 {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--text-h4);
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+  }
+  .typ-h5 {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-medium);
+    font-size: var(--text-h5);
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+  }
+  .typ-h6 {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-medium);
+    font-size: var(--text-h6);
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+  }
+  .typ-large {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-regular);
+    font-size: var(--text-large);
+    line-height: 1.5;
+  }
+  .typ-medium {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-medium);
+    font-size: var(--text-medium);
+    line-height: 1.55;
+  }
+  .typ-regular {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-medium);
+    font-size: var(--text-regular);
+    line-height: 1.6;
+  }
+  .typ-small {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-medium);
+    font-size: var(--text-small);
+    line-height: 1.55;
+  }
+  .typ-tiny {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-regular);
+    font-size: var(--text-tiny);
+    line-height: 1.5;
+  }
+  .typ-caption {
+    font-family: var(--font-secondary);
+    font-weight: var(--font-weight-regular);
+    font-size: var(--text-caption);
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+  
+  .typ-label {
+    font-family: var(--font-secondary);
+    font-weight: var(--font-weight-medium);
+    font-size: var(--text-label);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+  
+  .typ-nav {
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-medium);
+    font-size: var(--text-nav);
+    line-height: 1.2;
+  }
+  .typ-mono {
+    font-family: var(--font-secondary);
+    font-weight: var(--font-weight-regular);
+    font-size: var(--text-small);
+    line-height: 1.5;
+  }
+
+  
+  .site-grid {
+    display: grid;
+    grid-template-columns: var(--grid-main);
+    column-gap: var(--site-gutter);
+  }
+  .site-grid-pad {
+    padding-left: var(--site-gutter);
+    padding-right: var(--site-gutter);
+  }
+  
+  .bleed-frame {
+    position: relative;
+    width: calc(100% + 2 * var(--line-bleed));
+    margin-inline: calc(var(--line-bleed) * -1);
+  }
+}
+
+@layer base {
+  html {
+    overflow-x: clip;
+  }
+  body {
+    background-color: var(--bg-white);
+    color: var(--text-black);
+    font-family: var(--font-primary);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+}
+

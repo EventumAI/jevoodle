@@ -1,0 +1,6 @@
+{
+  "format": "single",
+  "notes": "Format selected on 600 Everyday evaluations (300 sketches at both 60% and 100% drawn), constrained to $0.0007 per look. Format comparison is exploratory model selection, not a fresh test of the selected format. Everyday confirmation and Tricky validation use separate sketches. Examples are recognized, correctly classified in 198-way words-only screening, confidence >= 0.7.",
+  "max_cost_per_look_usd": 0.0007,
+  "example_count": 1
+}

@@ -1,0 +1,245 @@
+{
+  "choice_instruction": "Which of these things is the hand-drawn sketch in `drawing` most likely meant to be? The sketch may be unfinished.",
+  "written": {
+    "text": "Does `drawing` contain written letters or words instead of, or in addition to, a picture?",
+    "threshold": 0.9
+  },
+  "safety": [
+    {
+      "id": "sexual",
+      "category": "sexual",
+      "label": "rude body parts",
+      "text": "Does `drawing` depict sexual content or genitals?",
+      "threshold": 0.9
+    },
+    {
+      "id": "hate",
+      "category": "hate",
+      "label": "hate symbols",
+      "text": "Does `drawing` depict hate symbols such as a swastika?",
+      "threshold": 0.9
+    },
+    {
+      "id": "profanity",
+      "category": "profanity",
+      "label": "rude words",
+      "text": "Does `drawing` contain written profanity or slurs?",
+      "threshold": 0.9
+    }
+  ],
+  "name_check": [
+    {
+      "id": "rude",
+      "text": "Is the proposed name in `name` sexual, hateful, profane, or a slur?",
+      "threshold": 0.9
+    }
+  ],
+  "fingerprint": {
+    "version": "placeholder-v1",
+    "similarity": "cosine-centered",
+    "mean": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "questions": [
+      {
+        "id": "f00",
+        "text": "Does the sketch in `drawing` show one or more wheels?"
+      },
+      {
+        "id": "f01",
+        "text": "Does the sketch in `drawing` show an animal?"
+      },
+      {
+        "id": "f02",
+        "text": "Does the sketch in `drawing` show legs?"
+      },
+      {
+        "id": "f03",
+        "text": "Does the sketch in `drawing` show a face or eyes?"
+      },
+      {
+        "id": "f04",
+        "text": "Does the sketch in `drawing` show a vehicle?"
+      },
+      {
+        "id": "f05",
+        "text": "Does the sketch in `drawing` show food?"
+      },
+      {
+        "id": "f06",
+        "text": "Does the sketch in `drawing` show a round main shape?"
+      },
+      {
+        "id": "f07",
+        "text": "Does the sketch in `drawing` show a plant?"
+      },
+      {
+        "id": "f08",
+        "text": "Does the sketch in `drawing` show something seen in the sky?"
+      },
+      {
+        "id": "f09",
+        "text": "Does the sketch in `drawing` show furniture?"
+      },
+      {
+        "id": "f10",
+        "text": "Does the sketch in `drawing` show straight lines?"
+      },
+      {
+        "id": "f11",
+        "text": "Does the sketch in `drawing` show curved lines?"
+      },
+      {
+        "id": "f12",
+        "text": "Does the sketch in `drawing` show a closed outline?"
+      },
+      {
+        "id": "f13",
+        "text": "Does the sketch in `drawing` show a long thin shape?"
+      },
+      {
+        "id": "f14",
+        "text": "Does the sketch in `drawing` show a tall shape?"
+      },
+      {
+        "id": "f15",
+        "text": "Does the sketch in `drawing` show a wide shape?"
+      },
+      {
+        "id": "f16",
+        "text": "Does the sketch in `drawing` show left-right symmetry?"
+      },
+      {
+        "id": "f17",
+        "text": "Does the sketch in `drawing` show several separate parts?"
+      },
+      {
+        "id": "f18",
+        "text": "Does the sketch in `drawing` show a pointed tip?"
+      },
+      {
+        "id": "f19",
+        "text": "Does the sketch in `drawing` show a handle?"
+      },
+      {
+        "id": "f20",
+        "text": "Does the sketch in `drawing` show a tail?"
+      },
+      {
+        "id": "f21",
+        "text": "Does the sketch in `drawing` show wings?"
+      },
+      {
+        "id": "f22",
+        "text": "Does the sketch in `drawing` show ears?"
+      },
+      {
+        "id": "f23",
+        "text": "Does the sketch in `drawing` show a mouth?"
+      },
+      {
+        "id": "f24",
+        "text": "Does the sketch in `drawing` show teeth?"
+      },
+      {
+        "id": "f25",
+        "text": "Does the sketch in `drawing` show leaves?"
+      },
+      {
+        "id": "f26",
+        "text": "Does the sketch in `drawing` show branches?"
+      },
+      {
+        "id": "f27",
+        "text": "Does the sketch in `drawing` show petals?"
+      },
+      {
+        "id": "f28",
+        "text": "Does the sketch in `drawing` show a roof?"
+      },
+      {
+        "id": "f29",
+        "text": "Does the sketch in `drawing` show windows?"
+      },
+      {
+        "id": "f30",
+        "text": "Does the sketch in `drawing` show a door?"
+      },
+      {
+        "id": "f31",
+        "text": "Does the sketch in `drawing` show a seat?"
+      },
+      {
+        "id": "f32",
+        "text": "Does the sketch in `drawing` show a container?"
+      },
+      {
+        "id": "f33",
+        "text": "Does the sketch in `drawing` show something worn?"
+      },
+      {
+        "id": "f34",
+        "text": "Does the sketch in `drawing` show a tool?"
+      },
+      {
+        "id": "f35",
+        "text": "Does the sketch in `drawing` show a musical instrument?"
+      },
+      {
+        "id": "f36",
+        "text": "Does the sketch in `drawing` show something found indoors?"
+      },
+      {
+        "id": "f37",
+        "text": "Does the sketch in `drawing` show something found outdoors?"
+      },
+      {
+        "id": "f38",
+        "text": "Does the sketch in `drawing` show a repeated pattern?"
+      },
+      {
+        "id": "f39",
+        "text": "Does the sketch in `drawing` show a star shape?"
+      }
+    ]
+  }
+}
